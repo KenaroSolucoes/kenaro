@@ -20,8 +20,8 @@ window.KENARO_CASES = [
     cliente: 'AuraComex',
     titulo: 'Plataforma de gestão de fretes e comex',
     tipo: 'Produto próprio (SaaS)',
-    resumo: 'Plataforma para agentes de carga, criada a partir da rotina real de uma empresa de logística internacional. Reúne em um só lugar embarques, cotações, documentos e financeiro, no lugar de planilhas, e-mails soltos e controles paralelos. É um produto próprio da Kenaro, com acesso por login e teste grátis por 14 dias.',
-    tags: ['SaaS para agentes de carga', 'Embarques · Cotações · Documentos · Financeiro', 'Teste grátis 14 dias'],
+    resumo: 'Plataforma para agentes de carga, criada a partir da rotina real de uma empresa de logística internacional. Reúne em um só lugar embarques, cotações, documentos e financeiro, no lugar de planilhas, e-mails soltos e controles paralelos. É um produto próprio da Kenaro, com acesso por login.',
+    tags: ['SaaS para agentes de carga', 'Embarques · Cotações · Documentos · Financeiro'],
     imagem: 'assets/cases/auracomex.jpg',
     link: 'https://auracomex.app',
     linkTexto: 'Conhecer o AuraComex'
