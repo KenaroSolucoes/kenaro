@@ -1,0 +1,12 @@
+# Arquivos que não devem ser publicados como parte do site
+.git
+.gitignore
+.assetsignore
+.vercel
+.wrangler
+.env*
+node_modules
+produtos
+wrangler.jsonc
+vercel.json
+README.md
